@@ -1,0 +1,44 @@
+{
+  "meals": [
+    {
+      "day": "Mon",
+      "name": "Lentil soup",
+      "minutes": 40,
+      "servings": 4,
+      "storage": "fridge",
+      "eat_in_days": 1,
+      "ingredients": [
+        {
+          "name": "lentils",
+          "qty": 400,
+          "unit": "g"
+        },
+        {
+          "name": "carrot",
+          "qty": 200,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "day": "Wed",
+      "name": "Chicken trays",
+      "minutes": 45,
+      "servings": 4,
+      "storage": "freezer",
+      "eat_in_days": 5,
+      "ingredients": [
+        {
+          "name": "chicken",
+          "qty": 800,
+          "unit": "g"
+        },
+        {
+          "name": "potato",
+          "qty": 600,
+          "unit": "g"
+        }
+      ]
+    }
+  ]
+}
