@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 398" font-family="sans-serif">
+<rect width="900" height="398" fill="#07090d"/>
+<text x="40" y="48" font-size="28" font-weight="bold" fill="#f8fafc">Meal Prep Week Planner</text>
+<text x="40" y="96" font-size="17" fill="#cbd5e1">Mon · Chicken rice bowls</text>
+<rect x="300" y="78" width="425" height="24" rx="8" fill="#fb923c"/>
+<text x="737" y="96" font-size="17" fill="#f8fafc">45.0</text>
+<text x="40" y="140" font-size="17" fill="#cbd5e1">Tue · Pasta bake</text>
+<rect x="300" y="122" width="330" height="24" rx="8" fill="#fb923c"/>
+<text x="642" y="140" font-size="17" fill="#f8fafc">35.0</text>
+<text x="40" y="184" font-size="17" fill="#cbd5e1">Wed · Bean soup</text>
+<rect x="300" y="166" width="472" height="24" rx="8" fill="#fb923c"/>
+<text x="784" y="184" font-size="17" fill="#f8fafc">50.0</text>
+<text x="40" y="228" font-size="17" fill="#cbd5e1">Thu · Stir fry</text>
+<rect x="300" y="210" width="283" height="24" rx="8" fill="#fb923c"/>
+<text x="595" y="228" font-size="17" fill="#f8fafc">30.0</text>
+<text x="40" y="272" font-size="17" fill="#cbd5e1">Fri · Salmon trays</text>
+<rect x="300" y="254" width="378" height="24" rx="8" fill="#fb923c"/>
+<text x="690" y="272" font-size="17" fill="#f8fafc">40.0</text>
+<text x="40" y="316" font-size="17" fill="#cbd5e1">Sat · Chickpea curry</text>
+<rect x="300" y="298" width="520" height="24" rx="8" fill="#fb923c"/>
+<text x="832" y="316" font-size="17" fill="#f8fafc">55.0</text>
+<text x="40" y="360" font-size="17" fill="#cbd5e1">Sun · Omelette prep</text>
+<rect x="300" y="342" width="189" height="24" rx="8" fill="#fb923c"/>
+<text x="501" y="360" font-size="17" fill="#f8fafc">20.0</text>
+</svg>
